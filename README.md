@@ -1,4 +1,4 @@
-# CoE: A Clue of Emotion Framework for Emotion Recognition in Conversations
+# [ACL 2025] CoE: A Clue of Emotion Framework for Emotion Recognition in Conversations
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/release/python-380/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.12+-ee4c2c.svg)](https://pytorch.org/)
